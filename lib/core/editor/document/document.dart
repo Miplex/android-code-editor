@@ -1,0 +1,9 @@
+export 'interfaces/text_document.dart';
+export 'document_model.dart';
+export 'document_position.dart';
+export 'document_range.dart';
+export 'document_line_index.dart';
+export 'exceptions/document_exceptions.dart';
+export 'piece_table/piece.dart';
+export 'piece_table/piece_table.dart';
+export 'piece_table/piece_table_buffer.dart';
